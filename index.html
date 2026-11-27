@@ -1,66 +1,67 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Free online PDF, image, text and calculator tools. Simple, private and fast."><title>Zoli Tools — Free Online Tools</title>
-<style>
-:root{--ink:#172033;--muted:#667085;--blue:#2563eb;--bg:#f7f8fc;--line:#e8ebf2;--white:#fff;--shadow:0 4px 18px rgba(22,34,64,.06)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}header{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:9px;font-weight:850;font-size:22px;letter-spacing:-.5px}.brandmark{background:linear-gradient(135deg,#2563eb,#7c3aed);color:white;border-radius:11px;width:36px;height:36px;display:grid;place-items:center}.brand span{color:var(--blue)}nav{display:flex;gap:22px;align-items:center}nav a{font-size:14px;text-decoration:none;color:#475467;font-weight:600}nav a:hover{color:var(--blue)}.hero{text-align:center;padding:48px 20px 24px}.hero h1{font-size:clamp(28px,4vw,46px);letter-spacing:-1.5px;margin:0 auto 14px;max-width:800px;line-height:1.13}.hero p{color:var(--muted);font-size:16px;line-height:1.6;max-width:700px;margin:0 auto 24px}.search{max-width:620px;margin:auto;display:flex;align-items:center;gap:10px;background:white;border:1px solid var(--line);border-radius:14px;padding:12px 15px;box-shadow:var(--shadow)}.search input{border:0;outline:0;flex:1;font-size:15px;min-width:0}.wrap{max-width:1180px;margin:auto;padding:18px 22px 70px}.filters{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:8px 0 30px}.filter{border:1px solid var(--line);background:white;border-radius:999px;padding:9px 15px;font-weight:600;font-size:13px;color:#475467;cursor:pointer}.filter.active,.filter:hover{background:var(--ink);color:white;border-color:var(--ink)}.section-title{font-size:20px;margin:0 0 16px;display:flex;align-items:center;gap:9px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:19px;min-height:170px;text-decoration:none;color:inherit;transition:transform .16s,box-shadow .16s,border .16s;display:block;cursor:pointer}.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(20,30,60,.09);border-color:#cbd5ff}.iconbox{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:15px;font-size:22px}.card h3{font-size:15px;margin:0 0 8px}.card p{font-size:12.5px;line-height:1.5;color:var(--muted);margin:0}.foot{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:var(--muted);font-size:13px;background:white}
-.modal{display:none;position:fixed;inset:0;background:#10182899;z-index:10;padding:16px;overflow:auto}.modal.show{display:flex;align-items:center;justify-content:center}.panel{background:white;border-radius:20px;max-width:650px;width:100%;padding:24px;box-shadow:0 20px 60px #0003;max-height:92vh;overflow:auto}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.panel h2{margin:0;font-size:22px}.close{border:0;background:#f1f3f8;border-radius:10px;padding:8px 12px;cursor:pointer;font-size:18px}.panel p{color:var(--muted);font-size:14px;line-height:1.5}.field{margin:14px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;font:inherit}.field textarea{min-height:120px}.row{display:flex;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:11px;background:var(--blue);color:white;font-weight:700;padding:11px 16px;cursor:pointer}.btn.secondary{background:#edf2ff;color:#2448a8}.output{background:#f7f8fc;padding:13px;border-radius:12px;margin-top:14px;white-space:pre-wrap;word-break:break-word}.status{font-size:13px;color:var(--muted);margin-top:10px}.hidden{display:none}.drop{border:2px dashed #cbd5e1;padding:24px;text-align:center;border-radius:14px;background:#fafbff}
-@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}nav{gap:12px}}@media(max-width:650px){.nav{padding:13px 16px}nav a:not(:last-child){display:none}.hero{padding:36px 16px 20px}.wrap{padding:14px 16px 48px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{padding:15px;min-height:158px}.filters{justify-content:flex-start;overflow:auto;flex-wrap:nowrap}.filter{white-space:nowrap}.panel{padding:18px}}@media(max-width:360px){.grid{grid-template-columns:1fr}}
-</style></head><body>
-<header><div class="nav"><div class="brand"><div class="brandmark">✦</div><span>Zoli</span>Tools</div><nav><a href="#pdf">PDF Tools</a><a href="#image">Image Tools</a><a href="#text">Text Tools</a><a href="#calc">Calculators</a></nav></div></header>
-<section class="hero"><h1>Every tool you need, in one simple place</h1><p>Free online tools to make everyday tasks easier. Fast, simple and accessible from any device.</p><div class="search">⌕ <input id="search" type="search" placeholder="Search for a tool..." aria-label="Search tools"></div></section>
-<main class="wrap"><div class="filters"><button class="filter active" data-cat="all">All tools</button><button class="filter" data-cat="pdf">PDF</button><button class="filter" data-cat="image">Image</button><button class="filter" data-cat="text">Text</button><button class="filter" data-cat="calc">Calculators</button></div>
-<section id="pdf"><h2 class="section-title">▤ PDF Tools</h2><div class="grid" id="pdfgrid"></div></section><section id="image" style="margin-top:36px"><h2 class="section-title">▧ Image Tools</h2><div class="grid" id="imagegrid"></div></section><section id="text" style="margin-top:36px"><h2 class="section-title">T Text Tools</h2><div class="grid" id="textgrid"></div></section><section id="calc" style="margin-top:36px"><h2 class="section-title">⊞ Calculators & Extras</h2><div class="grid" id="calcgrid"></div></section><p id="empty" style="display:none;text-align:center;color:#667085;padding:40px">No matching tools found.</p></main>
-<footer class="foot">© 2026 Zoli Tools · Free online tools, made simple.</footer>
-<div class="modal" id="modal"><div class="panel"><div class="panel-head"><h2 id="modalTitle">Tool</h2><button class="close" id="close">✕</button></div><div id="toolBody"></div><div id="status" class="status"></div></div></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-<script>
-const defs=[
-["Merge PDF","Combine multiple PDF files into one document.","pdf","files","#eaf2ff","#2563eb","merge"],
-["Split PDF","Extract a page range into a new PDF.","pdf","scissors","#fff0ed","#ea580c","split"],
-["Compress PDF","Compression options will be added in a later build.","pdf","minimize-2","#eaf8ef","#16a34a","soon"],
-["PDF to Word","Word conversion requires a more advanced conversion engine.","pdf","file-pen","#eaf2ff","#2563eb","soon"],
-["PDF to PowerPoint","Presentation conversion tool coming later.","pdf","presentation","#fff0ed","#ea580c","soon"],
-["PDF to Excel","Spreadsheet conversion tool coming later.","pdf","table-2","#eaf8ef","#16a34a","soon"],
-["Word to PDF","Word file conversion tool coming later.","pdf","file-check","#f2edff","#7c3aed","soon"],
-["PowerPoint to PDF","Presentation conversion tool coming later.","pdf","file-down","#fff0ed","#ea580c","soon"],
-["Excel to PDF","Spreadsheet conversion tool coming later.","pdf","sheet","#eaf8ef","#16a34a","soon"],
-["PDF to JPG","Convert PDF pages into JPG image files.","pdf","images","#fff9e5","#ca8a04","pdfjpg"],
-["JPG to PDF","Convert images into a PDF document.","pdf","image-plus","#fff9e5","#ca8a04","jpgpdf"],
-["Rotate PDF","Rotate all pages in a PDF file.","pdf","rotate-cw","#f2edff","#7c3aed","rotate"],
-["Image Compressor","Reduce image dimensions/quality to shrink file size.","image","image-down","#eaf8ef","#16a34a","imgcompress"],
-["Image Resizer","Resize images to custom dimensions.","image","crop","#eaf2ff","#2563eb","resize"],
-["Image Cropper","Basic crop utility coming later.","image","crop","#fff0ed","#ea580c","soon"],
-["PNG to JPG","Convert PNG images to JPG format.","image","file-image","#fff9e5","#ca8a04","pngjpg"],
-["JPG to PNG","Convert JPG images to PNG format.","image","file-image","#f2edff","#7c3aed","jpgpng"],
-["Word Counter","Count words, characters, paragraphs and lines.","text","text","#eaf2ff","#2563eb","word"],
-["Case Converter","Convert text to upper, lower or title case.","text","case-sensitive","#fceef7","#c02678","case"],
-["Remove Extra Spaces","Clean repeated spaces and trim text.","text","align-left","#fff0ed","#ea580c","spaces"],
-["Text to Slug","Create URL-friendly slug from text.","text","link","#eaf8ef","#16a34a","slug"],
-["Age Calculator","Calculate age from date of birth.","calc","calendar-days","#f2edff","#7c3aed","age"],
-["Percentage Calculator","Calculate what percent one value is of another.","calc","percent","#eaf2ff","#2563eb","percent"],
-["Discount Calculator","Calculate discount and final price.","calc","badge-percent","#fff0ed","#ea580c","discount"],
-["QR Code Generator","Create a QR code from text or a URL.","calc","qr-code","#eaf8ef","#16a34a","qr"],
-["Password Generator","Generate a random password in your browser.","calc","key-round","#fff9e5","#ca8a04","password"]
-];
-const dest={pdf:"pdfgrid",image:"imagegrid",text:"textgrid",calc:"calcgrid"};let category="all";
-function draw(){let q=document.getElementById("search").value.toLowerCase().trim();Object.values(dest).forEach(x=>document.getElementById(x).innerHTML="");let count=0;defs.forEach(t=>{if((category==="all"||category===t[2])&&(!q||t[0].toLowerCase().includes(q)||t[1].toLowerCase().includes(q))){let card=document.createElement("div");card.className="card";card.innerHTML=`<div class="iconbox" style="background:${t[4]};color:${t[5]}">${iconFor(t[3])}</div><h3>${t[0]}</h3><p>${t[1]}</p>`;card.onclick=()=>openTool(t);document.getElementById(dest[t[2]]).append(card);count++;}});document.getElementById("empty").style.display=count?"none":"block";document.querySelectorAll("main section").forEach(s=>{if(dest[s.id])s.style.display=document.getElementById(dest[s.id]).children.length?"block":"none"});}
-function iconFor(name){let icons={files:"▤",scissors:"✂", "minimize-2":"↘", "file-pen":"✎",presentation:"▣","table-2":"▦","file-check":"✓","file-down":"⇩",sheet:"▦",images:"▧","image-plus":"⊕","rotate-cw":"⟳","image-down":"⇩",crop:"▣","file-image":"▧",text:"T","case-sensitive":"Aa","align-left":"≡",link:"↗","calendar-days":"▦",percent:"%","badge-percent":"％","qr-code":"▦","key-round":"⚿"};return icons[name]||"✦"}
-document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{document.querySelector(".filter.active").classList.remove("active");b.classList.add("active");category=b.dataset.cat;draw()});document.getElementById("search").oninput=draw;
-const modal=document.getElementById("modal"),body=document.getElementById("toolBody"),status=document.getElementById("status");document.getElementById("close").onclick=()=>modal.classList.remove("show");modal.onclick=e=>{if(e.target===modal)modal.classList.remove("show")};
-function openTool(t){modal.classList.add("show");document.getElementById("modalTitle").textContent=t[0];body.innerHTML="";status.textContent="";let type=t[6];
-if(type==="soon"){body.innerHTML="<p>This tool is not functional yet. We are building the website gradually; this card is part of the planned catalogue.</p>";return}
-if(["merge","split","rotate","pdfjpg","jpgpdf"].includes(type)){pdfTool(type);return}
-if(["imgcompress","resize","pngjpg","jpgpng"].includes(type)){imageTool(type);return}
-if(type==="word"||type==="case"||type==="spaces"||type==="slug"){textTool(type);return}
-if(type==="age"||type==="percent"||type==="discount"){calcTool(type);return}
-if(type==="qr"||type==="password"){extraTool(type);return}}
-function fileInput(label,multiple,accept=""){return `<div class="field"><label>${label}</label><input type="file" id="files" ${multiple?"multiple":""} accept="${accept}"></div>`}
-function pdfTool(type){let title={merge:"Choose PDFs to merge",split:"Choose PDF and page range",rotate:"Choose PDF to rotate",pdfjpg:"Choose PDF to convert to images",jpgpdf:"Choose images to make a PDF"}[type];body.innerHTML=`<p>Files are processed in your browser. PDF tools require a browser with JavaScript enabled.</p>${fileInput(title,type==="merge"||type==="jpgpdf",type==="jpgpdf"?"image/*":".pdf")}${type==="split"?'<div class="field"><label>Pages to extract (example: 1-3,5)</label><input id="range" placeholder="1-3,5"></div>':''}${type==="rotate"?'<div class="field"><label>Rotation</label><select id="angle"><option value="90">90° clockwise</option><option value="180">180°</option><option value="270">270°</option></select></div>':''}<button class="btn" id="run">Process & download</button>`;document.getElementById("run").onclick=async()=>{try{let files=document.getElementById("files").files;if(!files.length)throw Error("Choose file(s) first.");status.textContent="Processing…";if(!window.PDFLib)throw Error("PDF library could not load. Please check internet connection and reload.");let {PDFDocument}=PDFLib;if(type==="merge"){let out=await PDFDocument.create();for(let f of files){let src=await PDFDocument.load(await f.arrayBuffer());let pages=await out.copyPages(src,src.getPageIndices());pages.forEach(p=>out.addPage(p))}save(await out.save(),"merged.pdf")}else if(type==="jpgpdf"){let out=await PDFDocument.create();for(let f of files){let bytes=await f.arrayBuffer();let img=f.type==="image/png"?await out.embedPng(bytes):await out.embedJpg(bytes);let page=out.addPage([img.width,img.height]);page.drawImage(img,{x:0,y:0,width:img.width,height:img.height})}save(await out.save(),"images.pdf")}else{let src=await PDFDocument.load(await files[0].arrayBuffer());if(type==="split"){let indices=parseRange(document.getElementById("range").value,src.getPageCount());let out=await PDFDocument.create();(await out.copyPages(src,indices)).forEach(p=>out.addPage(p));save(await out.save(),"split.pdf")}else if(type==="rotate"){let deg=Number(document.getElementById("angle").value);src.getPages().forEach(p=>p.setRotation(PDFLib.degrees((p.getRotation().angle+deg)%360)));save(await src.save(),"rotated.pdf")}else{let pages=src.getPages();for(let i=0;i<pages.length;i++){let p=pages[i],img=await p.renderToImage?.();}status.textContent="PDF-to-image conversion needs a rendering library and will be added in a later build.";return}}status.textContent="Done — download started."}catch(e){status.textContent=e.message}}}
-function parseRange(s,total){let out=new Set();if(!s.trim())throw Error("Enter page range.");s.split(",").forEach(part=>{part=part.trim();let m=part.match(/^(\d+)\s*-\s*(\d+)$/);if(m){let a=+m[1],b=+m[2];if(a<1||b<a||b>total)throw Error("Range outside document.");for(let i=a;i<=b;i++)out.add(i-1)}else if(/^\d+$/.test(part)){let n=+part;if(n<1||n>total)throw Error("Page number outside document.");out.add(n-1)}else throw Error("Invalid page range.")});return [...out].sort((a,b)=>a-b)}
-function save(bytes,name,type="application/pdf"){let blob=new Blob([bytes],{type}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
-function imageTool(type){body.innerHTML=`<p>Image processing is done in your browser. Choose an image.</p>${fileInput("Image file",false,"image/*")}${type==="resize"?'<div class="row"><div class="field" style="flex:1"><label>Width (px)</label><input id="w" type="number" placeholder="Width"></div><div class="field" style="flex:1"><label>Height (px)</label><input id="h" type="number" placeholder="Height"></div></div>':''}${type==="imgcompress"?'<div class="field"><label>Quality (0.1–1)</label><input id="quality" type="number" min="0.1" max="1" step="0.1" value="0.75"></div>':''}<button class="btn" id="run">Process & download</button>`;document.getElementById("run").onclick=()=>{let f=document.getElementById("files").files[0];if(!f){status.textContent="Choose an image first.";return}let img=new Image();img.onload=()=>{let c=document.createElement("canvas"),w=img.width,h=img.height;if(type==="resize"){w=Number(document.getElementById("w").value)||w;h=Number(document.getElementById("h").value)||h}c.width=w;c.height=h;c.getContext("2d").drawImage(img,0,0,w,h);let mime=(type==="pngjpg"||type==="imgcompress")?"image/jpeg":"image/png";let q=type==="imgcompress"?Math.max(.1,Math.min(1,Number(document.getElementById("quality").value)||.75)):.92;c.toBlob(blob=>{let a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=type==="pngjpg"||type==="imgcompress"?"image.jpg":"image.png";a.click();status.textContent="Done — download started."},mime,q)};img.onerror=()=>status.textContent="Could not read image.";img.src=URL.createObjectURL(f)}}
-function textTool(type){body.innerHTML=`<div class="field"><label>Enter your text</label><textarea id="txt" placeholder="Type or paste text here..."></textarea></div>${type==="case"?'<div class="row"><button class="btn secondary" data-case="upper">UPPERCASE</button><button class="btn secondary" data-case="lower">lowercase</button><button class="btn secondary" data-case="title">Title Case</button></div>':''}<button class="btn" id="run">${type==="word"?"Count text":"Convert"}</button><button class="btn secondary" id="copy">Copy result</button><div class="output" id="out"></div>`;let txt=document.getElementById("txt"),out=document.getElementById("out");document.getElementById("run").onclick=()=>{let s=txt.value;if(type==="word")out.textContent=`Words: ${s.trim()?s.trim().split(/\\s+/).length:0}\\nCharacters (with spaces): ${s.length}\\nCharacters (without spaces): ${s.replace(/\\s/g,"").length}\\nLines: ${s? s.split(/\\n/).length:0}\\nParagraphs: ${s.trim()?s.trim().split(/\\n\\s*\\n/).length:0}`;if(type==="spaces")out.textContent=s.replace(/\\s+/g," ").trim();if(type==="slug")out.textContent=s.toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");};document.querySelectorAll("[data-case]").forEach(b=>b.onclick=()=>{let s=txt.value;txt.value=b.dataset.case==="upper"?s.toUpperCase():b.dataset.case==="lower"?s.toLowerCase():s.toLowerCase().replace(/(^|\\s)\\S/g,m=>m.toUpperCase());out.textContent=txt.value});document.getElementById("copy").onclick=()=>navigator.clipboard?.writeText(out.textContent).then(()=>status.textContent="Copied.");}
-function calcTool(type){let fields=type==="age"?'<label>Date of birth</label><input id="date" type="date">':type==="percent"?'<label>Value</label><input id="a" type="number" placeholder="Value"><label>Percentage</label><input id="b" type="number" placeholder="Percent">':'<label>Original price</label><input id="a" type="number" placeholder="Price"><label>Discount (%)</label><input id="b" type="number" placeholder="Discount">';body.innerHTML=`<div class="field">${fields}</div><button class="btn" id="run">Calculate</button><div class="output" id="out"></div>`;document.getElementById("run").onclick=()=>{let out=document.getElementById("out");if(type==="age"){let d=new Date(document.getElementById("date").value);if(isNaN(d))return out.textContent="Enter a valid date.";let now=new Date();let age=now.getFullYear()-d.getFullYear();if(now.getMonth()<d.getMonth()||(now.getMonth()===d.getMonth()&&now.getDate()<d.getDate()))age--;out.textContent=age>=0?`Age: ${age} years`:"Date is in the future."}else{let a=Number(document.getElementById("a").value),b=Number(document.getElementById("b").value);out.textContent=type==="percent"?`${b}% of ${a} = ${(a*b/100).toFixed(2)}`:`Discount: ${(a*b/100).toFixed(2)}\\nFinal price: ${(a-a*b/100).toFixed(2)}`}}}
-function extraTool(type){body.innerHTML=type==="qr"?'<div class="field"><label>Text or URL</label><input id="q" placeholder="https://example.com"></div><button class="btn" id="run">Create QR</button><div id="qr" class="output"></div>':'<div class="field"><label>Password length</label><input id="len" type="number" value="16" min="6" max="128"></div><button class="btn" id="run">Generate password</button><div id="out" class="output"></div><button class="btn secondary" id="copy">Copy</button>';if(type==="qr")document.getElementById("run").onclick=()=>{let q=document.getElementById("q").value,div=document.getElementById("qr");div.innerHTML="";if(!q)return status.textContent="Enter text or a URL.";if(!window.QRCode)return status.textContent="QR library did not load.";new QRCode(div,{text:q,width:220,height:220});status.textContent="QR code generated. Screenshot/save the QR image.";};else{document.getElementById("run").onclick=()=>{let n=Math.max(6,Math.min(128,Number(document.getElementById("len").value)||16)),chars="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%^&*",s="";for(let i=0;i<n;i++)s+=chars[Math.floor(Math.random()*chars.length)];document.getElementById("out").textContent=s};document.getElementById("copy").onclick=()=>navigator.clipboard?.writeText(document.getElementById("out").textContent).then(()=>status.textContent="Copied.")}}
-draw();
-</script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zoli Tools – Smart Tools. Simple Solutions.</title>
+    <meta
+      name="description"
+      content="Free browser-based PDF, image, text, utility, and social video SEO tools. Fast, private local processing with 85 tools in one clean workspace."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Zoli Tools" />
+    <meta property="og:title" content="Zoli Tools – Smart Tools. Simple Solutions." />
+    <meta
+      property="og:description"
+      content="Free browser-based PDF, image, text, utility, and social video SEO tools. Fast, private local processing with 85 tools in one clean workspace."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Zoli Tools – Smart Tools. Simple Solutions." />
+    <meta
+      name="twitter:description"
+      content="Free browser-based PDF, image, text, utility, and social video SEO tools. Fast, private local processing with 85 tools in one clean workspace."
+    />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('zoli-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Zoli Tools",
+        "alternateName": "Zoli Tools – Smart Tools. Simple Solutions.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "description": "85 free browser-based PDF, image, text, utility, and social media video SEO tools with private local processing.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Zoli Tools"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-white text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
